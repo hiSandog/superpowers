@@ -37,6 +37,17 @@ Skills use Claude Code tool names. Non-CC platforms: see `references/codex-tools
 
 # Using Skills
 
+## Checking for Skill Updates
+
+Skills evolve. Always check for updates before starting work:
+
+```bash
+/plugin update superpowers
+/plugin list
+```
+
+If updates are available, reinstall to get the latest version. Old versions may lack improvements or bug fixes.
+
 ## The Rule
 
 **Invoke relevant or requested skills BEFORE any response or action.** Even a 1% chance a skill might apply means that you should invoke the skill to check. If an invoked skill turns out to be wrong for the situation, you don't need to use it.
